@@ -1,0 +1,6 @@
+{
+  "name": "Speedtest",
+  "description": "High-precision internet speed test tool measuring download, upload, ping, jitter, and network diagnostics with large typography gauges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
